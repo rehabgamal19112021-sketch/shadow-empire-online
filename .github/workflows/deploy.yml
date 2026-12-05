@@ -22,7 +22,7 @@ jobs:
           unzip -o Shadow-Empire-GitHub-Upload-FIXED.zip -d game
           cd game
           npm install --legacy-peer-deps
-          npm run build
+          npm run build -- --base=/shadow-empire-online/
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v3
